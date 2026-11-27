@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#392d28">
+  <meta name="description" content="One little turkey. Three very bad places to be dinner. An original autumn escape adventure.">
+  <title>Gobble Dash: The Great Thanksgiving Escape</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #292723; }
+    body { display: grid; place-items: center; touch-action: none; }
+    canvas { display: block; width: 100%; height: 100%; object-fit: contain; outline: none; }
+    canvas:focus-visible { outline: 3px solid #e9bd64; outline-offset: -3px; }
+  </style>
+</head>
+<body>
+  <canvas id="game" tabindex="0" aria-label="Gobble Dash. Escape as Pip the turkey. Space jumps, Down slides, H hides. Enter starts. All controls also work with the mouse.">Your browser needs Canvas 2D to help Pip escape.</canvas>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
